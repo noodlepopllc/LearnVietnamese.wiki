@@ -6,4 +6,4 @@ Why Vietnamese? I will be visiting Vietnam next year and I really need to learn 
 
 We will start with google colab on cpu only initially. I will be updating everyday here, my patreon as well as notrifications via X. There is already a colab covering translation and notebooks covering the above topics in the repository. The next step will be making a page to more thoroughly document the set up and what is needed to run as well as documentation links.
 
-## [Getting started with google colab](url)
+## [Getting started with google colab](https://github.com/noodlepopllc/LearnVietnamese/wiki/Getting-Started-With-Google-Colab)
