@@ -2,6 +2,6 @@ Google colab is a great platform for getting started with AI. This site lets you
 
 Go to [Translation notebook](https://github.com/noodlepopllc/LearnVietnamese/blob/main/Colab/Translate.ipynb) and click on the colab link within the page. This will open this notebook directly in google colab.
 
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/979b6aed-513d-42df-82c6-e5f01470d35d" />
+<img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/979b6aed-513d-42df-82c6-e5f01470d35d" />
 
 
