@@ -1,4 +1,4 @@
-
+# Welcome to Learn Vietnamese
 
 This is the first large scale AI project I have started. The goal is to find the best LLM AI models that can be run locally for the purpose of building a website and learning resources in order to teach myself Vietnamese.
 
