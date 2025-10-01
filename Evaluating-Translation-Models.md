@@ -25,5 +25,7 @@ Click on the double arrows at the top to restart kernel and rerun all cells, thi
 
 The data folder will then have a json file with all the results and an html file summarizing them.
 
+https://htmlpreview.github.io/?https://github.com/noodlepopllc/LearnVietnamese/blob/main/Notebooks/data/index.html
+
 
 
