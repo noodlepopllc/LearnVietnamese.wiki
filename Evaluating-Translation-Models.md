@@ -21,3 +21,9 @@ jupyter lab
 Click on EvaluateTranslators.ipynb as in image below 
 <img width="1280" height="700" alt="image" src="https://github.com/user-attachments/assets/6a799b35-b02a-4558-bfcf-7ab86c3b250d" />
 
+Click on the double arrows at the top to restart kernel and rerun all cells, this will take a few minutes to download all the models and run all the cells
+
+The data folder will then have a json file with all the results and an html file summarizing them.
+
+
+
