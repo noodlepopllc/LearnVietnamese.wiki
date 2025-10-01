@@ -27,5 +27,18 @@ The data folder will then have a json file with all the results and an html file
 
 https://htmlpreview.github.io/?https://github.com/noodlepopllc/LearnVietnamese/blob/main/Notebooks/data/index.html
 
+## Observations
+- - -
+
+NlpHUST/t5-en-vi-small - not surprising is the worst, this is a small model based on an older text2text processing model, though this is the only model that was able to translate daisy-chain
+
+VietAI/envit5-translation - was really good and it only requires a single model for vietnamese and english translations, it did get have some issues with Orange Marmalade instead translating Marmalade Outside when original English was "Orange Marmalade" outside referring to the label of the vial. It does appear to have translated it correctly to Vietnamese since the other model was able to translate it back into English correctly.
+
+vinai/vinai-translate-en2vi-v2 - This model did pretty well though also not perfect, it refers to daisy's as chamomile, the two flowers are from the same family and are easy to confuse, plus there is the minor issue with how daisy-chain is translated to a link which is accurate though not precise
+
+Since I am going to use this for a document about learning Vietnamese, I believe I will use both of the best models, show both potential translations and how they are conjugated from the original English I feel this would be an excellent learning exercise
+
+
+
 
 
